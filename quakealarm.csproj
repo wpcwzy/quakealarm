@@ -6,7 +6,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="anglesharp" Version="0.12.1" />
+    <PackageReference Include="anglesharp" Version="1.5.0" />
     <PackageReference Include="Baidu.AI" Version="3.6.13" />
   </ItemGroup>
 
